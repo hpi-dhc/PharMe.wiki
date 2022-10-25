@@ -27,3 +27,5 @@ verbatim: how many percent of genes are examined? (depending on onboarding) I
 screens: onboarding, loading screens
 remaining questions: 4 verbatim and 2 gist questions per goal or all together?
 - number of questions may change
+
+Also see [survey](https://docs.google.com/document/d/1PKLFrYCUIAu6tGRFc6EJWfjJGPGwv5qUP1DsEq4ZKEg/edit)
